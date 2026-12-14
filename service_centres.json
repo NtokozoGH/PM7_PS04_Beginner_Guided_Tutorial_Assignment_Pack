@@ -1,0 +1,35 @@
+{
+  "provider": "CityConnect",
+  "centres": [
+    {
+      "region": "CBD",
+      "centre_name": "Civic Hub",
+      "staff": 18,
+      "open_hour": "07:30"
+    },
+    {
+      "region": "North",
+      "centre_name": "North Depot",
+      "staff": 12,
+      "open_hour": "08:00"
+    },
+    {
+      "region": "East",
+      "centre_name": "East Yard",
+      "staff": 11,
+      "open_hour": "08:00"
+    },
+    {
+      "region": "West",
+      "centre_name": "West Depot",
+      "staff": 8,
+      "open_hour": "08:30"
+    },
+    {
+      "region": "South",
+      "centre_name": "South Yard",
+      "staff": 7,
+      "open_hour": "08:30"
+    }
+  ]
+}

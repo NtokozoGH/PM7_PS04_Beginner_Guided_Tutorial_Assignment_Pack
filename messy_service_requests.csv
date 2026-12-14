@@ -1,0 +1,241 @@
+request_id,opened_on,closed_on,service_type,location,priority,satisfaction_rating,resident_comment
+SR00001,31/03/2026 17:52,2026-04-07 22:40,Water,CBD | Ward 6,High,N/A,Ref SR-00001 — work done. Call 021-555-1000 if needed.
+SR00002,2026-01-26 15:47,2026-01-29 22:59,Sanitation,CBD | Ward 7,Low,5,"Please close ticket SR-00002. Great, fixed quickly. Email me at resident2@mail.test"
+SR00003,2026-06-12 15:17,2026-06-25 08:05,Roads,North | Ward 1,Medium,1,Ticket SR-00003 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00004,2026-02-19 11:32,2026-03-05 23:32,Electricity,North | Ward 7,Medium,2,Ticket SR-00004 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00005,2026-02-20 13:13,2026-03-07 06:01,Sanitation,East | Ward 7,Low,2,Ticket SR-00005 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00006,2026-05-30 09:01,2026-06-12 04:13,Electricity,South | Ward 1,Medium,2,Ticket SR-00006 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00007,2026-03-23 17:21,2026-03-30 10:09,Electricity,South | Ward 4,High,3,Ref SR-00007 — work done. Call 021-555-1006 if needed.
+SR00008,2026/04/22,2026-05-18 13:23,Roads,East | Ward 6,High,2,Ticket SR-00008 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00009,2026-02-23 17:55,2026-03-31 01:07,Water,East | Ward 3,Low,3,Ticket SR-00009 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00010,2026-03-20 13:37,2026-03-24 04:01,Waste,South | Ward 4,Low,4,"Please close ticket SR-00010. Great, fixed quickly. Email me at resident10@mail.test"
+SR00011,2026-01-19 12:05,2026-01-20 21:41,Sanitation,West | Ward 4,High,4,"Please close ticket SR-00011. Great, fixed quickly. Email me at resident11@mail.test"
+SR00012,19/01/2026 17:39,2026-01-28 00:51,Roads,CBD | Ward 2,High,5,Ref SR-00012 — work done. Call 021-555-1011 if needed.
+SR00013,2026-04-12 18:04,2026-04-13 22:52,Waste,East | Ward 4,High,4,"Please close ticket SR-00013. Great, fixed quickly. Email me at resident13@mail.test"
+SR00014,2026-04-18 13:39,2026-05-08 13:39,Water,West | Ward 7,Medium,3,Ticket SR-00014 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00015,2026/06/04,2026-06-07 04:53,Water,East | Ward 1,Medium,5,"Please close ticket SR-00015. Great, fixed quickly. Email me at resident15@mail.test"
+SR00016,2026-03-10 13:59,2026-03-13 16:23,Waste,South | Ward 3,Medium,5,"Please close ticket SR-00016. Great, fixed quickly. Email me at resident16@mail.test"
+SR00017,2026-04-05 08:37,2026-04-10 20:37,Roads,North | Ward 5,Low,3,Ref SR-00017 — work done. Call 021-555-1016 if needed.
+SR00018,2026-02-26 17:17,2026-02-28 12:29,Roads,West | Ward 3,Low,4,"Please close ticket SR-00018. Great, fixed quickly. Email me at resident18@mail.test"
+SR00019,2026-03-01 16:52,2026-03-06 07:16,Waste,West | Ward 1,High,5,Ref SR-00019 — work done. Call 021-555-1018 if needed.
+SR00020,2026-03-26 10:06,2026-03-31 22:06,Sanitation,West | Ward 7,High,N/A,Ref SR-00020 — work done. Call 021-555-1019 if needed.
+SR00021,2026-03-05 17:19,2026-03-11 22:07,Sanitation,North | Ward 6,Low,4,Ref SR-00021 — work done. Call 021-555-1020 if needed.
+SR00022,2026/05/28,2026-05-31 11:44,Electricity,North | Ward 3,High,4,"Please close ticket SR-00022. Great, fixed quickly. Email me at resident22@mail.test"
+SR00023,03/04/2026 13:38,2026-04-09 11:14,Roads,East | Ward 4,Medium,5,Ref SR-00023 — work done. Call 021-555-1022 if needed.
+SR00024,2026-02-22 09:19,2026-03-02 02:07,Electricity,West | Ward 7,Medium,5,Ref SR-00024 — work done. Call 021-555-1023 if needed.
+SR00025,2026-02-10 16:42,2026-02-12 21:30,Water,North | Ward 2,High,5,"Please close ticket SR-00025. Great, fixed quickly. Email me at resident25@mail.test"
+SR00026,2026-03-31 10:35,2026-04-05 10:35,Water,South | Ward 1,Medium,5,Ref SR-00026 — work done. Call 021-555-1025 if needed.
+SR00027,2026-04-18 17:17,2026-04-20 12:29,Electricity,West | Ward 6,Medium,5,"Please close ticket SR-00027. Great, fixed quickly. Email me at resident27@mail.test"
+SR00028,2026-02-13 09:36,2026-02-18 14:24,Sanitation,East | Ward 1,Medium,4,Ref SR-00028 — work done. Call 021-555-1027 if needed.
+SR00029,2026/06/16,2026-07-08 00:30,Electricity,West | Ward 3,Medium,2,Ticket SR-00029 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00030,2026-05-08 16:29,2026-05-11 18:53,Water,CBD | Ward 4,Medium,4,"Please close ticket SR-00030. Great, fixed quickly. Email me at resident30@mail.test"
+SR00031,2026-04-17 15:13,2026-05-06 20:01,Electricity,West | Ward 6,Medium,1,Ticket SR-00031 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00032,2026-06-02 14:35,2026-06-06 14:35,Water,CBD | Ward 5,Medium,4,Ref SR-00032 — work done. Call 021-555-1031 if needed.
+SR00033,2026-05-10 14:25,2026-05-16 00:01,Roads,South | Ward 2,Medium,4,Ref SR-00033 — work done. Call 021-555-1032 if needed.
+SR00034,25/05/2026 08:38,2026-05-27 08:38,Sanitation,CBD | Ward 4,Low,4,"Please close ticket SR-00034. Great, fixed quickly. Email me at resident34@mail.test"
+SR00035,2026-03-21 12:58,2026-03-24 12:58,Roads,West | Ward 7,Medium,5,"Please close ticket SR-00035. Great, fixed quickly. Email me at resident35@mail.test"
+SR00036,2026/03/07,2026-03-12 04:04,Roads,West | Ward 6,Low,4,Ref SR-00036 — work done. Call 021-555-1035 if needed.
+SR00037,2026-02-19 10:27,2026-02-23 22:27,Electricity,North | Ward 2,Low,5,Ref SR-00037 — work done. Call 021-555-1036 if needed.
+SR00038,2026-01-31 13:47,2026-02-04 08:59,Sanitation,CBD | Ward 5,Medium,4,"Please close ticket SR-00038. Great, fixed quickly. Email me at resident38@mail.test"
+SR00039,2026-05-20 11:29,2026-06-09 06:41,Roads,West | Ward 4,Low,N/A,Ticket SR-00039 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00040,2026-06-04 13:21,2026-06-15 08:33,Electricity,North | Ward 4,High,2,Ticket SR-00040 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00041,2026-03-14 11:14,2026-04-18 23:14,Roads,East | Ward 3,Low,3,Ticket SR-00041 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00042,2026-03-09 12:09,2026-03-19 00:09,Roads,North | Ward 2,Medium,3,Ref SR-00042 — work done. Call 021-555-1041 if needed.
+SR00043,2026/04/08,2026-04-11 15:50,Waste,North | Ward 7,Low,5,"Please close ticket SR-00043. Great, fixed quickly. Email me at resident43@mail.test"
+SR00044,2026-01-20 09:39,2026-02-15 14:27,Water,South | Ward 1,Medium,2,Ticket SR-00044 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00045,14/03/2026 17:45,2026-03-22 05:45,Waste,North | Ward 4,Medium,4,Ref SR-00045 — work done. Call 021-555-1044 if needed.
+SR00046,2026-01-10 16:13,2026-01-17 18:37,Electricity,East | Ward 3,High,4,Ref SR-00046 — work done. Call 021-555-1045 if needed.
+SR00047,2026-05-14 11:53,2026-05-27 07:05,Sanitation,North | Ward 1,High,2,Ticket SR-00047 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00048,2026-03-30 16:52,2026-04-09 00:04,Electricity,South | Ward 1,Medium,3,Ref SR-00048 — work done. Call 021-555-1047 if needed.
+SR00049,2026-04-25 14:47,2026-06-16 05:11,Roads,South | Ward 6,Low,2,Ticket SR-00049 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00050,2026/04/27,2026-05-03 19:10,Roads,South | Ward 5,High,5,Ref SR-00050 — work done. Call 021-555-1049 if needed.
+SR00051,2026-04-27 15:58,2026-05-06 15:58,Roads,North | Ward 1,Medium,3,Ref SR-00051 — work done. Call 021-555-1050 if needed.
+SR00052,2026-03-14 14:43,2026-03-23 00:19,Electricity,West | Ward 6,Medium,3,Ref SR-00052 — work done. Call 021-555-1051 if needed.
+SR00053,2026-05-25 13:09,2026-06-04 22:45,Water,CBD | Ward 5,Low,2,Ticket SR-00053 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00054,2026-03-25 16:59,2026-03-29 19:23,Electricity,North | Ward 6,Medium,5,Ref SR-00054 — work done. Call 021-555-1053 if needed.
+SR00055,2026-03-12 10:54,2026-04-06 03:42,Roads,East | Ward 1,Low,1,Ticket SR-00055 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00056,27/04/2026 13:28,2026-05-07 15:52,Electricity,North | Ward 6,Medium,1,Ticket SR-00056 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00057,2026/02/19,2026-02-27 08:38,Waste,South | Ward 6,High,3,Ref SR-00057 — work done. Call 021-555-1056 if needed.
+SR00058,2026-05-15 15:23,2026-05-29 08:11,Sanitation,West | Ward 3,Medium,N/A,Ticket SR-00058 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00059,2026-05-28 08:38,2026-05-30 06:14,Waste,South | Ward 6,Medium,4,"Please close ticket SR-00059. Great, fixed quickly. Email me at resident59@mail.test"
+SR00060,2026-02-09 12:20,2026-02-12 07:32,Sanitation,North | Ward 7,Low,4,"Please close ticket SR-00060. Great, fixed quickly. Email me at resident60@mail.test"
+SR00061,2026-04-27 17:17,2026-04-30 19:41,Waste,West | Ward 7,Low,4,"Please close ticket SR-00061. Great, fixed quickly. Email me at resident61@mail.test"
+SR00062,2026-05-09 09:35,2026-05-15 02:23,Sanitation,North | Ward 5,Medium,3,Ref SR-00062 — work done. Call 021-555-1061 if needed.
+SR00063,2026-05-27 17:37,2026-06-03 10:25,Electricity,West | Ward 1,High,3,Ref SR-00063 — work done. Call 021-555-1062 if needed.
+SR00064,2026/02/23,2026-02-28 01:01,Roads,West | Ward 6,High,5,Ref SR-00064 — work done. Call 021-555-1063 if needed.
+SR00065,2026-06-12 08:29,2026-06-26 15:41,Water,West | Ward 3,Medium,1,Ticket SR-00065 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00066,2026-04-17 08:22,2026-04-28 05:58,Electricity,North | Ward 7,Medium,3,Ticket SR-00066 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00067,06/05/2026 14:40,2026-05-08 09:52,Roads,South | Ward 2,Low,5,"Please close ticket SR-00067. Great, fixed quickly. Email me at resident67@mail.test"
+SR00068,2026-02-21 17:50,2026-04-01 01:02,Electricity,North | Ward 6,Medium,1,Ticket SR-00068 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00069,2026-06-01 12:40,2026-06-03 03:04,Sanitation,West | Ward 3,Medium,4,"Please close ticket SR-00069. Great, fixed quickly. Email me at resident69@mail.test"
+SR00070,2026-06-13 11:27,2026-06-28 23:27,Sanitation,South | Ward 6,Medium,2,Ticket SR-00070 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00071,2026/01/14,2026-02-20 08:18,Electricity,South | Ward 6,Low,3,Ticket SR-00071 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00072,2026-06-07 14:02,2026-06-26 14:02,Water,North | Ward 6,High,3,Ticket SR-00072 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00073,2026-05-24 12:42,2026-05-26 07:54,Roads,South | Ward 4,Medium,4,"Please close ticket SR-00073. Great, fixed quickly. Email me at resident73@mail.test"
+SR00074,2026-03-24 16:28,2026-03-28 04:28,Roads,North | Ward 6,Low,4,"Please close ticket SR-00074. Great, fixed quickly. Email me at resident74@mail.test"
+SR00075,2026-05-17 17:26,2026-05-27 19:50,Water,North | Ward 5,Low,2,Ticket SR-00075 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00076,2026-02-04 15:41,2026-02-13 18:05,Roads,North | Ward 7,Low,5,Ref SR-00076 — work done. Call 021-555-1075 if needed.
+SR00077,2026-02-13 15:48,2026-02-19 08:36,Sanitation,East | Ward 2,Medium,N/A,Ref SR-00077 — work done. Call 021-555-1076 if needed.
+SR00078,17/02/2026 10:21,2026-02-23 10:21,Electricity,South | Ward 3,Low,5,Ref SR-00078 — work done. Call 021-555-1077 if needed.
+SR00079,2026-05-28 16:49,2026-05-30 00:01,Electricity,West | Ward 3,Medium,5,"Please close ticket SR-00079. Great, fixed quickly. Email me at resident79@mail.test"
+SR00080,2026-06-12 12:54,2026-06-14 08:06,Waste,North | Ward 4,Low,5,"Please close ticket SR-00080. Great, fixed quickly. Email me at resident80@mail.test"
+SR00081,2026-04-10 16:20,2026-04-12 01:56,Sanitation,North | Ward 5,Low,4,"Please close ticket SR-00081. Great, fixed quickly. Email me at resident81@mail.test"
+SR00082,2026-02-28 08:16,2026-03-04 15:28,Electricity,South | Ward 3,Medium,4,Ref SR-00082 — work done. Call 021-555-1081 if needed.
+SR00083,2026-01-28 10:07,2026-01-31 22:07,Waste,CBD | Ward 6,Medium,4,"Please close ticket SR-00083. Great, fixed quickly. Email me at resident83@mail.test"
+SR00084,2026-02-10 10:20,2026-02-11 19:56,Roads,CBD | Ward 5,Medium,5,"Please close ticket SR-00084. Great, fixed quickly. Email me at resident84@mail.test"
+SR00085,2026/05/01,2026-05-16 22:40,Roads,South | Ward 7,Low,3,Ticket SR-00085 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00086,2026-03-07 16:54,2026-03-08 07:18,Waste,West | Ward 2,Low,5,"Please close ticket SR-00086. Great, fixed quickly. Email me at resident86@mail.test"
+SR00087,2026-03-10 09:56,2026-03-14 02:44,Sanitation,West | Ward 4,High,5,"Please close ticket SR-00087. Great, fixed quickly. Email me at resident87@mail.test"
+SR00088,2026-03-05 16:00,2026-03-26 23:12,Water,East | Ward 7,Low,1,Ticket SR-00088 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00089,21/01/2026 15:12,2026-01-29 05:36,Electricity,CBD | Ward 3,High,3,Ref SR-00089 — work done. Call 021-555-1088 if needed.
+SR00090,2026-04-28 15:24,2026-05-04 01:00,Sanitation,North | Ward 4,Medium,3,Ref SR-00090 — work done. Call 021-555-1089 if needed.
+SR00091,2026-04-23 13:59,2026-05-01 01:59,Water,North | Ward 3,Low,3,Ref SR-00091 — work done. Call 021-555-1090 if needed.
+SR00092,2026/01/15,2026-01-21 19:37,Electricity,East | Ward 7,High,3,Ref SR-00092 — work done. Call 021-555-1091 if needed.
+SR00093,2026-06-05 13:07,2026-06-09 03:31,Roads,East | Ward 5,High,5,"Please close ticket SR-00093. Great, fixed quickly. Email me at resident93@mail.test"
+SR00094,2026-04-24 15:45,2026-05-07 08:33,Water,West | Ward 3,Medium,3,Ticket SR-00094 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00095,2026-05-11 14:18,2026-05-16 21:30,Roads,CBD | Ward 6,High,3,Ref SR-00095 — work done. Call 021-555-1094 if needed.
+SR00096,2026-01-11 17:07,2026-01-13 17:07,Waste,West | Ward 6,Low,N/A,"Please close ticket SR-00096. Great, fixed quickly. Email me at resident96@mail.test"
+SR00097,2026-04-09 09:31,2026-04-19 09:31,Roads,West | Ward 6,Medium,3,Ticket SR-00097 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00098,2026-06-09 14:47,2026-06-21 19:35,Water,West | Ward 3,Medium,2,Ticket SR-00098 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00099,2026/03/10,2026-03-18 16:08,Electricity,CBD | Ward 1,Medium,3,Ref SR-00099 — work done. Call 021-555-1098 if needed.
+SR00100,01/02/2026 10:00,2026-02-08 02:48,Roads,CBD | Ward 5,High,5,Ref SR-00100 — work done. Call 021-555-1099 if needed.
+SR00101,2026-06-07 11:47,2026-06-14 04:35,Water,CBD | Ward 6,Low,5,Ref SR-00101 — work done. Call 021-555-1100 if needed.
+SR00102,2026-01-16 14:38,2026-01-21 14:38,Waste,North | Ward 4,High,3,Ref SR-00102 — work done. Call 021-555-1101 if needed.
+SR00103,2026-05-02 17:15,2026-05-22 17:15,Water,North | Ward 6,High,2,Ticket SR-00103 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00104,2026-01-31 10:38,2026-02-07 17:50,Electricity,North | Ward 1,Medium,3,Ref SR-00104 — work done. Call 021-555-1103 if needed.
+SR00105,2026-03-02 16:47,2026-03-21 23:59,Roads,North | Ward 5,Medium,2,Ticket SR-00105 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00106,2026/01/30,2026-02-03 21:45,Water,North | Ward 5,Medium,5,Ref SR-00106 — work done. Call 021-555-1105 if needed.
+SR00107,2026-06-03 11:49,2026-06-10 21:25,Water,West | Ward 4,Low,5,Ref SR-00107 — work done. Call 021-555-1106 if needed.
+SR00108,2026-03-25 12:04,2026-03-26 12:04,Waste,North | Ward 7,High,5,"Please close ticket SR-00108. Great, fixed quickly. Email me at resident108@mail.test"
+SR00109,2026-04-23 09:43,2026-05-01 02:31,Electricity,East | Ward 7,Low,4,Ref SR-00109 — work done. Call 021-555-1108 if needed.
+SR00110,2026-05-01 11:20,2026-05-06 04:08,Roads,North | Ward 2,Medium,5,Ref SR-00110 — work done. Call 021-555-1109 if needed.
+SR00111,07/06/2026 17:21,2026-06-12 19:45,Water,West | Ward 6,Medium,3,Ref SR-00111 — work done. Call 021-555-1110 if needed.
+SR00112,2026-04-10 15:53,2026-04-17 11:05,Sanitation,East | Ward 1,Low,3,Ref SR-00112 — work done. Call 021-555-1111 if needed.
+SR00113,2026/02/18,2026-02-19 04:31,Roads,West | Ward 2,High,5,"Please close ticket SR-00113. Great, fixed quickly. Email me at resident113@mail.test"
+SR00114,2026-02-19 13:04,2026-02-21 03:28,Electricity,West | Ward 1,Low,4,"Please close ticket SR-00114. Great, fixed quickly. Email me at resident114@mail.test"
+SR00115,2026-04-04 12:55,2026-04-06 12:55,Waste,North | Ward 7,High,N/A,"Please close ticket SR-00115. Great, fixed quickly. Email me at resident115@mail.test"
+SR00116,2026-05-27 16:36,2026-06-05 14:12,Electricity,East | Ward 5,Low,4,Ref SR-00116 — work done. Call 021-555-1115 if needed.
+SR00117,2026-01-21 08:49,2026-01-27 04:01,Electricity,South | Ward 7,Medium,4,Ref SR-00117 — work done. Call 021-555-1116 if needed.
+SR00118,2026-05-30 13:04,2026-06-03 22:40,Electricity,East | Ward 7,High,4,Ref SR-00118 — work done. Call 021-555-1117 if needed.
+SR00119,2026-05-08 12:46,2026-05-09 22:22,Sanitation,North | Ward 3,Low,4,"Please close ticket SR-00119. Great, fixed quickly. Email me at resident119@mail.test"
+SR00120,2026/01/16,2026-01-28 09:17,Electricity,East | Ward 1,Low,3,Ticket SR-00120 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00121,2026-06-02 13:33,2026-07-07 20:45,Water,North | Ward 3,Low,2,Ticket SR-00121 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00122,06/05/2026 16:42,2026-05-09 11:54,Electricity,West | Ward 2,Medium,4,"Please close ticket SR-00122. Great, fixed quickly. Email me at resident122@mail.test"
+SR00123,2026-01-19 16:17,2026-02-20 13:53,Water,West | Ward 2,Low,3,Ticket SR-00123 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00124,2026-05-09 16:09,2026-05-24 04:09,Roads,South | Ward 6,Medium,1,Ticket SR-00124 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00125,2026-01-25 15:07,2026-02-08 12:43,Water,North | Ward 2,Medium,2,Ticket SR-00125 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00126,2026-03-09 10:57,2026-03-21 01:21,Electricity,West | Ward 3,Low,2,Ticket SR-00126 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00127,2026/03/22,2026-03-24 18:35,Sanitation,East | Ward 7,Medium,5,"Please close ticket SR-00127. Great, fixed quickly. Email me at resident127@mail.test"
+SR00128,2026-01-15 14:53,2026-01-27 02:53,Waste,CBD | Ward 7,Medium,1,Ticket SR-00128 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00129,2026-03-06 13:49,2026-03-10 13:49,Electricity,CBD | Ward 1,High,3,Ref SR-00129 — work done. Call 021-555-1128 if needed.
+SR00130,2026-01-08 17:45,2026-01-18 08:09,Electricity,West | Ward 5,High,5,Ref SR-00130 — work done. Call 021-555-1129 if needed.
+SR00131,2026-06-03 16:05,2026-06-10 08:53,Electricity,CBD | Ward 7,Low,4,Ref SR-00131 — work done. Call 021-555-1130 if needed.
+SR00132,2026-06-08 13:25,2026-06-13 13:25,Waste,West | Ward 6,Medium,3,Ref SR-00132 — work done. Call 021-555-1131 if needed.
+SR00133,09/03/2026 18:04,2026-03-11 20:28,Waste,East | Ward 6,Medium,4,"Please close ticket SR-00133. Great, fixed quickly. Email me at resident133@mail.test"
+SR00134,2026/03/20,2026-04-17 16:42,Water,West | Ward 7,Medium,N/A,Ticket SR-00134 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00135,2026-01-11 11:06,2026-01-20 06:18,Electricity,CBD | Ward 1,Medium,3,Ref SR-00135 — work done. Call 021-555-1134 if needed.
+SR00136,2026-05-26 13:59,2026-06-10 04:23,Water,West | Ward 3,Medium,1,Ticket SR-00136 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00137,2026-05-03 11:36,2026-05-16 14:00,Water,East | Ward 3,Medium,1,Ticket SR-00137 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00138,2026-03-01 12:37,2026-03-22 05:25,Roads,CBD | Ward 1,Medium,3,Ticket SR-00138 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00139,2026-05-01 15:58,2026-05-12 15:58,Water,South | Ward 1,Low,2,Ticket SR-00139 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00140,2026-01-29 09:31,2026-02-21 09:31,Water,CBD | Ward 2,High,2,Ticket SR-00140 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00141,2026/05/02,2026-06-04 12:59,Roads,South | Ward 5,Low,1,Ticket SR-00141 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00142,2026-04-28 11:29,2026-04-29 18:41,Waste,CBD | Ward 7,Medium,5,"Please close ticket SR-00142. Great, fixed quickly. Email me at resident142@mail.test"
+SR00143,2026-06-03 13:23,2026-06-05 15:47,Roads,North | Ward 4,Low,4,"Please close ticket SR-00143. Great, fixed quickly. Email me at resident143@mail.test"
+SR00144,26/05/2026 14:18,2026-05-31 04:42,Electricity,West | Ward 4,Low,3,Ref SR-00144 — work done. Call 021-555-1143 if needed.
+SR00145,2026-05-30 16:03,2026-06-26 08:51,Water,South | Ward 4,Low,1,Ticket SR-00145 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00146,2026-05-05 17:25,2026-05-27 10:13,Electricity,South | Ward 2,High,3,Ticket SR-00146 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00147,2026-03-07 14:17,2026-03-25 19:05,Roads,East | Ward 3,Low,2,Ticket SR-00147 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00148,2026/03/05,2026-03-13 12:45,Electricity,CBD | Ward 7,Low,5,Ref SR-00148 — work done. Call 021-555-1147 if needed.
+SR00149,2026-03-09 12:36,2026-03-17 05:24,Roads,West | Ward 2,Medium,3,Ref SR-00149 — work done. Call 021-555-1148 if needed.
+SR00150,2026-02-17 15:04,2026-02-26 05:28,Electricity,South | Ward 2,Medium,3,Ref SR-00150 — work done. Call 021-555-1149 if needed.
+SR00151,2026-02-25 10:03,2026-03-11 10:03,Sanitation,South | Ward 6,Medium,3,Ticket SR-00151 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00152,2026-02-08 08:48,2026-02-18 23:12,Electricity,North | Ward 1,Low,3,Ticket SR-00152 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00153,2026-03-19 13:32,2026-03-21 20:44,Waste,CBD | Ward 3,High,N/A,"Please close ticket SR-00153. Great, fixed quickly. Email me at resident153@mail.test"
+SR00154,2026-04-08 15:28,2026-04-13 20:16,Roads,East | Ward 2,Low,5,Ref SR-00154 — work done. Call 021-555-1153 if needed.
+SR00155,12/05/2026 16:18,2026-05-22 18:42,Water,South | Ward 6,Low,2,Ticket SR-00155 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00156,2026-05-12 15:42,2026-05-18 08:30,Roads,West | Ward 1,Medium,4,Ref SR-00156 — work done. Call 021-555-1155 if needed.
+SR00157,2026-02-02 12:18,2026-02-02 21:54,Sanitation,East | Ward 6,Low,4,"Please close ticket SR-00157. Great, fixed quickly. Email me at resident157@mail.test"
+SR00158,2026-02-21 14:36,2026-02-23 17:00,Roads,South | Ward 3,Medium,4,"Please close ticket SR-00158. Great, fixed quickly. Email me at resident158@mail.test"
+SR00159,2026-06-06 13:54,2026-06-13 13:54,Sanitation,North | Ward 6,Medium,5,Ref SR-00159 — work done. Call 021-555-1158 if needed.
+SR00160,2026-03-13 15:53,2026-03-14 11:05,Electricity,CBD | Ward 3,Medium,5,"Please close ticket SR-00160. Great, fixed quickly. Email me at resident160@mail.test"
+SR00161,2026-01-13 11:25,2026-01-15 04:13,Waste,East | Ward 1,Medium,4,"Please close ticket SR-00161. Great, fixed quickly. Email me at resident161@mail.test"
+SR00162,2026/03/21,2026-04-24 22:30,Water,South | Ward 6,Medium,3,Ticket SR-00162 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00163,2026-04-12 13:50,2026-05-06 16:14,Roads,North | Ward 2,Medium,2,Ticket SR-00163 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00164,2026-02-04 15:49,2026-03-02 01:25,Roads,East | Ward 2,Low,3,Ticket SR-00164 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00165,2026-03-01 18:13,2026-03-06 08:37,Waste,South | Ward 1,Low,3,Ref SR-00165 — work done. Call 021-555-1164 if needed.
+SR00166,22/04/2026 11:35,2026-04-26 13:59,Waste,CBD | Ward 2,High,5,Ref SR-00166 — work done. Call 021-555-1165 if needed.
+SR00167,2026-02-15 15:37,2026-03-03 10:49,Water,South | Ward 3,Medium,2,Ticket SR-00167 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00168,2026-04-24 15:59,2026-05-08 11:11,Water,CBD | Ward 5,Low,2,Ticket SR-00168 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00169,2026/05/07,2026-05-10 13:10,Roads,CBD | Ward 2,Low,4,"Please close ticket SR-00169. Great, fixed quickly. Email me at resident169@mail.test"
+SR00170,2026-05-24 15:29,2026-05-26 10:41,Roads,North | Ward 3,Low,5,"Please close ticket SR-00170. Great, fixed quickly. Email me at resident170@mail.test"
+SR00171,2026-01-19 09:52,2026-01-25 17:04,Water,South | Ward 3,High,4,Ref SR-00171 — work done. Call 021-555-1170 if needed.
+SR00172,2026-03-29 10:15,2026-05-02 00:39,Roads,East | Ward 6,Medium,N/A,Ticket SR-00172 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00173,2026-02-28 08:21,2026-03-08 08:21,Roads,CBD | Ward 6,Medium,5,Ref SR-00173 — work done. Call 021-555-1172 if needed.
+SR00174,2026-06-09 14:55,2026-06-14 07:43,Waste,East | Ward 1,High,4,Ref SR-00174 — work done. Call 021-555-1173 if needed.
+SR00175,2026-03-29 09:06,2026-03-30 09:06,Sanitation,CBD | Ward 6,High,4,"Please close ticket SR-00175. Great, fixed quickly. Email me at resident175@mail.test"
+SR00176,2026/05/12,2026-05-16 20:11,Sanitation,North | Ward 1,Medium,3,Ref SR-00176 — work done. Call 021-555-1175 if needed.
+SR00177,09/05/2026 08:38,2026-05-15 01:26,Waste,South | Ward 1,Medium,4,Ref SR-00177 — work done. Call 021-555-1176 if needed.
+SR00178,2026-02-02 13:47,2026-02-10 16:11,Electricity,West | Ward 4,Low,3,Ref SR-00178 — work done. Call 021-555-1177 if needed.
+SR00179,2026-03-01 18:10,2026-03-06 06:10,Waste,West | Ward 4,Medium,4,Ref SR-00179 — work done. Call 021-555-1178 if needed.
+SR00180,2026-03-07 16:08,2026-03-13 11:20,Water,CBD | Ward 3,Low,3,Ref SR-00180 — work done. Call 021-555-1179 if needed.
+SR00181,2026-05-31 13:03,2026-06-08 13:03,Roads,North | Ward 4,Low,3,Ref SR-00181 — work done. Call 021-555-1180 if needed.
+SR00182,2026-02-03 09:53,2026-02-24 09:53,Electricity,South | Ward 3,Low,2,Ticket SR-00182 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00183,2026/02/17,2026-02-21 23:47,Sanitation,South | Ward 7,Medium,3,Ref SR-00183 — work done. Call 021-555-1182 if needed.
+SR00184,2026-05-31 09:48,2026-06-07 09:48,Water,East | Ward 3,Medium,3,Ref SR-00184 — work done. Call 021-555-1183 if needed.
+SR00185,2026-03-02 10:28,2026-03-17 20:04,Water,South | Ward 6,High,3,Ticket SR-00185 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00186,2026-03-03 13:25,2026-03-21 08:37,Water,West | Ward 6,Low,1,Ticket SR-00186 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00187,2026-04-02 09:49,2026-04-13 02:37,Waste,South | Ward 1,Low,3,Ticket SR-00187 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00188,07/04/2026 14:27,2026-04-12 14:27,Electricity,East | Ward 3,Low,3,Ref SR-00188 — work done. Call 021-555-1187 if needed.
+SR00189,2026-01-14 16:12,2026-01-21 11:24,Water,West | Ward 7,Medium,4,Ref SR-00189 — work done. Call 021-555-1188 if needed.
+SR00190,2026/05/23,2026-06-10 20:33,Roads,East | Ward 7,Medium,3,Ticket SR-00190 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00191,2026-03-21 14:35,2026-03-25 02:35,Water,CBD | Ward 2,Low,N/A,"Please close ticket SR-00191. Great, fixed quickly. Email me at resident191@mail.test"
+SR00192,2026-03-03 13:34,2026-03-18 11:10,Electricity,East | Ward 2,Low,2,Ticket SR-00192 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00193,2026-02-10 16:45,2026-02-15 09:33,Water,East | Ward 2,Low,4,Ref SR-00193 — work done. Call 021-555-1192 if needed.
+SR00194,2026-05-13 14:05,2026-05-22 06:53,Water,East | Ward 2,High,5,Ref SR-00194 — work done. Call 021-555-1193 if needed.
+SR00195,2026-04-08 15:31,2026-04-12 03:31,Sanitation,North | Ward 6,High,4,"Please close ticket SR-00195. Great, fixed quickly. Email me at resident195@mail.test"
+SR00196,2026-05-30 12:20,2026-06-03 19:32,Electricity,East | Ward 3,Medium,4,Ref SR-00196 — work done. Call 021-555-1195 if needed.
+SR00197,2026/03/25,2026-04-06 11:47,Electricity,South | Ward 3,Medium,3,Ticket SR-00197 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00198,2026-01-17 12:50,2026-01-29 12:50,Water,East | Ward 2,Medium,3,Ticket SR-00198 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00199,08/05/2026 12:50,2026-05-10 00:50,Waste,CBD | Ward 2,High,4,"Please close ticket SR-00199. Great, fixed quickly. Email me at resident199@mail.test"
+SR00200,2026-06-09 13:40,2026-06-29 13:40,Roads,West | Ward 1,Medium,2,Ticket SR-00200 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00201,2026-02-18 11:41,2026-03-05 11:41,Roads,South | Ward 4,Medium,1,Ticket SR-00201 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00202,2026-01-15 17:09,2026-02-02 17:09,Water,East | Ward 6,High,3,Ticket SR-00202 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00203,2026-03-01 08:28,2026-03-03 13:16,Waste,East | Ward 2,Medium,5,"Please close ticket SR-00203. Great, fixed quickly. Email me at resident203@mail.test"
+SR00204,2026/05/05,2026-05-12 03:36,Waste,East | Ward 6,Low,5,Ref SR-00204 — work done. Call 021-555-1203 if needed.
+SR00205,2026-01-22 13:10,2026-03-04 03:34,Water,North | Ward 4,Low,2,Ticket SR-00205 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00206,2026-04-08 16:55,2026-05-14 19:19,Water,South | Ward 1,Low,3,Ticket SR-00206 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00207,2026-04-18 10:48,2026-05-06 10:48,Roads,North | Ward 1,Low,1,Ticket SR-00207 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00208,2026-02-03 16:41,2026-02-11 14:17,Electricity,West | Ward 2,Medium,4,Ref SR-00208 — work done. Call 021-555-1207 if needed.
+SR00209,2026-01-13 10:41,2026-01-27 13:05,Roads,East | Ward 3,Low,3,Ticket SR-00209 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00210,10/03/2026 14:32,2026-03-27 00:08,Sanitation,South | Ward 5,Low,N/A,Ticket SR-00210 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00211,2026/02/17,2026-03-03 20:24,Water,South | Ward 3,Medium,3,Ticket SR-00211 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00212,2026-06-14 08:33,2026-06-15 10:57,Waste,East | Ward 3,High,5,"Please close ticket SR-00212. Great, fixed quickly. Email me at resident212@mail.test"
+SR00213,2026-04-15 11:07,2026-04-17 03:55,Roads,CBD | Ward 3,Medium,4,"Please close ticket SR-00213. Great, fixed quickly. Email me at resident213@mail.test"
+SR00214,2026-02-03 17:17,2026-02-21 00:29,Water,East | Ward 1,Medium,2,Ticket SR-00214 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00215,2026-06-13 15:02,2026-06-16 03:02,Waste,North | Ward 7,Medium,4,"Please close ticket SR-00215. Great, fixed quickly. Email me at resident215@mail.test"
+SR00216,2026-04-25 10:34,2026-05-04 17:46,Electricity,East | Ward 4,Low,4,Ref SR-00216 — work done. Call 021-555-1215 if needed.
+SR00217,2026-03-14 17:44,2026-03-20 15:20,Sanitation,North | Ward 6,Medium,5,Ref SR-00217 — work done. Call 021-555-1216 if needed.
+SR00218,2026/05/03,2026-05-06 10:03,Water,CBD | Ward 7,Medium,4,"Please close ticket SR-00218. Great, fixed quickly. Email me at resident218@mail.test"
+SR00219,2026-01-10 17:17,2026-01-14 10:05,Sanitation,West | Ward 7,High,4,"Please close ticket SR-00219. Great, fixed quickly. Email me at resident219@mail.test"
+SR00220,2026-01-26 08:48,2026-01-28 20:48,Electricity,East | Ward 2,Medium,5,"Please close ticket SR-00220. Great, fixed quickly. Email me at resident220@mail.test"
+SR00221,26/04/2026 09:41,2026-05-19 12:05,Roads,West | Ward 3,High,3,Ticket SR-00221 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00222,2026-05-18 13:54,2026-05-21 18:42,Waste,CBD | Ward 5,Medium,5,"Please close ticket SR-00222. Great, fixed quickly. Email me at resident222@mail.test"
+SR00223,2026-06-02 14:53,2026-06-12 19:41,Electricity,South | Ward 7,Low,3,Ticket SR-00223 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00224,2026-03-02 15:04,2026-03-04 17:28,Sanitation,South | Ward 5,High,5,"Please close ticket SR-00224. Great, fixed quickly. Email me at resident224@mail.test"
+SR00225,2026/01/18,2026-01-26 05:51,Sanitation,CBD | Ward 4,Low,3,Ref SR-00225 — work done. Call 021-555-1224 if needed.
+SR00226,2026-03-28 14:38,2026-04-07 12:14,Sanitation,West | Ward 7,Medium,4,Ref SR-00226 — work done. Call 021-555-1225 if needed.
+SR00227,2026-03-17 10:01,2026-03-26 02:49,Electricity,South | Ward 6,Low,5,Ref SR-00227 — work done. Call 021-555-1226 if needed.
+SR00228,2026-02-14 08:35,2026-02-15 06:11,Waste,CBD | Ward 1,Medium,5,"Please close ticket SR-00228. Great, fixed quickly. Email me at resident228@mail.test"
+SR00229,2026-03-19 12:25,2026-03-22 14:49,Sanitation,CBD | Ward 3,Medium,N/A,"Please close ticket SR-00229. Great, fixed quickly. Email me at resident229@mail.test"
+SR00230,2026-05-08 13:17,2026-05-09 20:29,Sanitation,North | Ward 5,High,4,"Please close ticket SR-00230. Great, fixed quickly. Email me at resident230@mail.test"
+SR00231,2026-03-04 09:53,2026-03-18 02:41,Roads,East | Ward 1,Medium,1,Ticket SR-00231 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00232,19/02/2026 13:59,2026-03-01 09:11,Roads,East | Ward 2,Medium,5,Ref SR-00232 — work done. Call 021-555-1231 if needed.
+SR00233,2026-01-17 10:44,2026-01-18 10:44,Electricity,CBD | Ward 3,Medium,5,"Please close ticket SR-00233. Great, fixed quickly. Email me at resident233@mail.test"
+SR00234,2026-04-15 11:44,2026-04-19 21:20,Waste,South | Ward 5,Medium,4,Ref SR-00234 — work done. Call 021-555-1233 if needed.
+SR00235,2026-02-07 09:46,2026-02-12 02:34,Roads,West | Ward 2,Medium,3,Ref SR-00235 — work done. Call 021-555-1234 if needed.
+SR00236,2026-04-01 14:13,2026-04-06 02:13,Roads,South | Ward 2,High,4,Ref SR-00236 — work done. Call 021-555-1235 if needed.
+SR00237,2026-04-03 13:34,2026-04-18 06:22,Electricity,East | Ward 5,Low,2,Ticket SR-00237 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00238,2026-05-22 12:12,2026-06-16 21:48,Electricity,West | Ward 2,Medium,3,Ticket SR-00238 still delayed and leaking. Contact help@cityconnect.test / 021-555-0199
+SR00239,2026/04/29,2026-05-01 06:17,Sanitation,East | Ward 2,Low,4,"Please close ticket SR-00239. Great, fixed quickly. Email me at resident239@mail.test"
+SR00240,2026-06-10 13:41,2026-06-14 06:29,Waste,CBD | Ward 7,Low,4,"Please close ticket SR-00240. Great, fixed quickly. Email me at resident240@mail.test"
